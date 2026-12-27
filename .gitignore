@@ -1,0 +1,5 @@
+dist/
+*.ipk
+!release/*.ipk
+.DS_Store
+node_modules/

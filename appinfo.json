@@ -1,0 +1,16 @@
+{
+  "id": "com.cattv.webos",
+  "version": "1.1.0",
+  "vendor": "CatTV",
+  "type": "web",
+  "main": "index.html",
+  "title": "CatTV",
+  "icon": "icon.png",
+  "largeIcon": "images/largeIcon.png",
+  "bgColor": "#06060a",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "handlesRelaunch": true,
+  "description": "CatTV for webOS - 直播/点播播放器，节目源由用户自行配置",
+  "requiredACG": []
+}
