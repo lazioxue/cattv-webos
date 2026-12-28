@@ -1,4 +1,4 @@
-# CatTV for webOS
+# CatTV for webOS 3.0
 
 把 [CatTV](https://github.com/haser5250/CatTV)（Android 播放器）的界面与数据格式思路，用 HTML5 重写成 **LG webOS 电视**可安装的 web 应用（IPK）。纯前端、无后端、不内置任何内容，直播源与点播源全部由你自己填。
 
